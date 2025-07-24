@@ -10,3 +10,6 @@ NOTE: this will install node version manager: https://github.com/nvm-sh/nvm
 ```bash
 sudo apt-get update && sudo apt-get install git
 ```
+
+#### For sudo:
+There is a problem with your system
