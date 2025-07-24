@@ -1,0 +1,1 @@
+### `Error: Required command '$cmd' is not installed or not in PATH. For more info: `
